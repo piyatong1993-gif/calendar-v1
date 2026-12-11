@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.thaicalendar",
+  "appName": "ปฏิทิน",
+  "webDir": "www",
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
